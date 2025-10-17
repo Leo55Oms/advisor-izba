@@ -1,0 +1,62 @@
+# Временные файлы
+*.tmp
+*.temp
+*~
+
+# Логи
+*.log
+logs/
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS файлы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node.js (если используется)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python (если используется)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Временные файлы сервера
+.python-http-server/
+
+# Кэш браузера
+.cache/
+
+# Переменные окружения
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Сборка (если будет добавлена)
+dist/
+build/
+
+# Тестовые файлы
+test/
+tests/
+*.test.js
+*.spec.js
+
+# Документация сборки
+docs/build/
+

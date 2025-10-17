@@ -1,0 +1,41 @@
+{
+  "name": "crypto-advisor",
+  "version": "1.0.0",
+  "description": "IZBA INVEST - Крипто-Советник с AI-анализом рынка",
+  "main": "index.html",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python server.py",
+    "serve": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Deploy to your preferred platform'"
+  },
+  "keywords": [
+    "crypto",
+    "trading",
+    "ai",
+    "dashboard",
+    "finance",
+    "bitcoin",
+    "cryptocurrency"
+  ],
+  "author": "IZBA INVEST",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/crypto-advisor.git"
+  },
+  "homepage": "https://yourusername.github.io/crypto-advisor/",
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
+
